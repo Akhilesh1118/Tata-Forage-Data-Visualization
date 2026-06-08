@@ -68,21 +68,20 @@ The dashboard was designed to answer the following key questions:
 
 ## Dashboard Screenshots
 
-### Dashboard Overview
-![Dashboard](screenshots/dashboard_overview.png)
+### 1. Dashboard Overview
+![Dashboard Overview](screenshots/01_Tata_Dashboard_Overview.png)
 
-### Revenue by Month
-![Revenue Trend](screenshots/revenue_by_month.png)
+### 2. Revenue by Month
+![Revenue by Month](screenshots/02_Revenue_by_Month.png)
 
-### Revenue by Country
-![Country Revenue](screenshots/revenue_by_country.png)
+### 3. Top Countries by Revenue
+![Top Countries by Revenue](screenshots/03_Top_Countries_by_Revenue.png)
 
-### Revenue by Customer
-![Customer Revenue](screenshots/revenue_by_customer.png)
+### 4. Top Customers by Revenue
+![Top Customers by Revenue](screenshots/04_Top_Customers_by_Revenue.png)
 
-### Revenue Distribution Map
-![Revenue Map](screenshots/revenue_map.png)
-
+### 5. Global Revenue Map
+![Global Revenue Map](screenshots/05_Global_Revenue_Map.png)
 ---
 
 ## Project Structure
