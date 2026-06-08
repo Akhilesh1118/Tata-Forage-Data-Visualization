@@ -89,15 +89,18 @@ The dashboard was designed to answer the following key questions:
 ```text
 Tata-Forage-Data-Visualization/
 │
+├── data/
+│   └── Online Retail.xlsx
+│
+├── screenshots/
+│   ├── 01_Tata_Dashboard_Overview.png
+│   ├── 02_Revenue_by_Month.png
+│   ├── 03_Top_Countries_by_Revenue.png
+│   ├── 04_Top_Customers_by_Revenue.png
+│   └── 05_Global_Revenue_Map.png
 ├── README.md
 ├── Tata_Data_Visualization_Dashboard.pbix
 │
-├── screenshots/
-│   ├── dashboard_overview.png
-│   ├── revenue_by_month.png
-│   ├── revenue_by_country.png
-│   ├── revenue_by_customer.png
-│   └── revenue_map.png
 ```
 
 ---
